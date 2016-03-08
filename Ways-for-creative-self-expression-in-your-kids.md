@@ -10,4 +10,4 @@ Whether you are a parent or teacher or anyone who is involved with kids must hav
 
 **Take art out of the four walls:** Encourage your child to inspire from surrounding and daily lives. Make them to observe things around them so that they become capable of developing their own ideas. 
     
-We at Fastudent.com are offering various art kits and related materials that will your kid to enhance their creativity. You can purchase art materials of their choice at an affordable price. In case of any query, you can email us at care@fastudent.com.
+We at  are offering various art kits and related materials that will your kid to enhance their creativity. You can purchase art materials of their choice at an affordable price. In case of any query, you can email us at care@fastudent.com.
