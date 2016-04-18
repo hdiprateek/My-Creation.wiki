@@ -4,9 +4,11 @@ For instance, how would you figure out if a thing is a countable or a un-countab
 
 A countable noun is a word that is utilized as a name. It can be the name of:     
 
-•	A man: Ram
-•	A Place: India
-•	An animal: Bear    
+•	A man: Ram    
+
+•	A Place: India    
+
+•	An animal: Bear        
 
 The "thing" has been disturbing non-local users of English. Anything can be a thing. A physical item can be a thing, a thought can be a thing, a living thing can be a thing, etc.    
 
