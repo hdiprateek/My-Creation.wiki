@@ -10,7 +10,7 @@ In any case, there are retail locations that likewise convey unique tablets that
 
 Samples of spots where purchasers can look are Amazon and eBay. These online destinations are committed for purchasing and offering of things, and are eminent for being more sensibly valued than comparative things found in stores.      
 
-**Why is it Cheaper? **     
+**Why is it Cheaper?**     
 
 If sitting tight for that premium **[android tablet](http://tabletadda.com/tablets.html?operating_system=103)** or iPad to go on special is a lot of an errand for you, you can decide on cheap tablets available to be purchased that are low on the prominence radar. There are numerous android tablet makers that request an impressively bring down cost for their things than what the famous contraption organizations request with their items.       
 
